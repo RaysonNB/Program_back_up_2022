@@ -396,7 +396,7 @@ if __name__ == "__main__":
                 e = d - 400 #number is he last distance
                 if abs(e)<=20:
                     step="grap"
-                    step2="brian nigga"
+                    step2="step_done"
                 v = 0.001 * e
                 if v > 0:
                     v = min(v, 0.2)
